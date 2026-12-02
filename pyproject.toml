@@ -23,7 +23,7 @@ semver = "^3.0.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.2.2"
-black = "^24.4.2"
+black = ">=24.4.2,<27.0.0"
 
 [tool.poetry.scripts]
 qc_opendrive = 'qc_opendrive.main:main'
